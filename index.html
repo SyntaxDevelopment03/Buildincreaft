@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link  href="./output.css" rel="stylesheet">
+    <link rel="icon" href="./image/logo.webp" loading="lazy">
+     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+<body>
+    <div class="w-full bg-white h-screen flex items-center justify-center flex-col fixed z-50" id="perloader">
+<img src="./image/logo.webp" alt="" class="max-w-28 animate-bounce" >
+
+
+    </div>
+    <nav class="bg-white flex items-center justify-between w-full h-16 shadow-md px-10 fixed top-0 right-0 z-40">
+       <a href="#home"> <img src="image/logo.webp" alt="" class="max-w-28" loading="lazy"></a>
+
+              <ul class="fixed md:static top-0 right-0 h-screen md:h-auto w-64 md:w-auto bg-white md:bg-transparent flex flex-col md:flex-row items-center gap-6 pt-20 md:pt-0 translate-x-full md:translate-x-0 transition duration-700 ease-in-out shadow-lg md:shadow-none" id="nav-menu">
+              <li class="text-[#FE9402] cursor-pointer font-semibold "><a href="#home">Home</a></li>
+               <li class="hover:text-[#FE9402]  cursor-pointer font-semibold"><a href="#about">About</a></li>
+      <li class="hover:text-[#FE9402]  cursor-pointer font-semibold"><a href="#services">Services</a></li>
+      <li class="hover:text-[#FE9402]  cursor-pointer font-semibold"><a href="book.html">Book</a></li>
+       <li class="hover:text-[#FE9402]  cursor-pointer font-semibold"><a href="contact.html">Contact</a></li>
+   
+        <h1 class="font-bold text-4xl text-black md:hidden absolute top-5 right-5 cursor-pointer" id="close">&times;</h1>
+      
+
+
+
+      </ul>
+      <div id="menu-btn" class="md:hidden flex flex-col gap-1 cursor-pointer">
+    <div class="bg-[#FE9402] w-5 h-1 rounded"></div>
+    <div class="bg-[#FE9402] w-8 h-1 rounded"></div>
+    <div class="bg-[#FE9402] w-5 h-1 rounded"></div>
+  </div>
+    </nav>
+<section id="home" class="py-6 bg-[url('image/hero.webp')]  bg-cover bg-left relative">
+    <div class="bg-blue-900/40 inset-0 absolute "></div>
+ <div class=" w-full h-screen text-white flex flex-col items-start px-5 justify-center relative lazy-content opacity-0">
+    <div class="flex item-center justify-start gap-5 flex-col py-24">
+        <h5 class="font-semibold xs:text-xl md:text-3xl">We Build, We Craft</h5>
+        <h2 class=" text-5xl md:text-6xl font-bold ">Building Dreams  <br>
+        Through Construction
+        </h2>
+        <p>We deliver high-quality residentialand commericial construction services with percision, innovation, and lasting value.</p>
+        <div class="flex items-center gap-4">
+            <a href="#about"><button class="bg-[#FE9402] px-5 py-3 rounded-md font-bold">Get Started </button></a>
+            <a href="portfolio.html"><button class="bg-transparent hover:bg-[#FE9402] px-5 py-3 rounded-md font-bold border-2 border-[#FE9402] transition ease-in-out">View Protfolio</button></a>
+        </div>
+    </div>
+ </div>
+
+</section>
+
+   <section id="about" class="py-6">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-4 bg-[#F6F6F6] mt-36 p-5  drop-shadow-lg">
+        <div class="bg-white  py-10 flex items-start justify-start gap-10 flex-col rounded-md p-5 lazy-content opacity-0 drop-shadow-lg">
+        <h6 class="text-left font-semibold underline">About US</h6>
+        <h4 class="font-bold text-3xl">Improving properties for your satisfaction</h4>
+        <p>With years of experience in the industry, we are committed to deliver exceptional results that exceed our clients expections.</p>
+        </div>
+
+        <div class="bg-white  py-5 flex items-end justify-end gap-4 flex-col rounded-md p-5 lazy-content opacity-0 drop-shadow-lg">
+        <p>We bring your vision to life with percision, expertise, and innovation. Our team of experienced construction engineers is dedicated to delivering safe, efficient and sustainable solution for residential, commericial and industrial project.</p>
+        <p>From initial planning and design to execution and project management, we ensure every detail is handled with the standards of quality and professionalism. Trust us to build structures that stand the test of time while exceeding your expections.</p>
+
+        <div class="flex item-center justify-start w-full">
+            <button class="bg-[#FE9402] text-white px-5 py-3 rounded-md font-semibold ">Read More</button>
+        </div>
+
+        </div>
+        <div class="bg-white  py-5 flex items-start justify-start gap-4 flex-col rounded-md mb-4 bg-[url('image/imh.webp')]  bg-cover bg-right h-96 lazy-content opacity-0 drop-shadow-lg">
+          
+        </div>
+     
+    </div>
+    <div class="max-w-7xl mx-auto bg-[url('image/img3.webp')] h-96 bg-cover bg-center mt-28 p-6 relative drop-shadow-lg">
+
+        <div class="bg-white rounded-md flex item-center justify-end gap-5 flex-col sm:w-100 md:w-96 p-4 absolute -bottom-10 right-10">
+            <h2 class="font-bold">Let's work together to create <br> sustainable and innovative construction solution.</h2>
+            <p>From strategic planning and architectural design to full-scale construction and project management, we deliver high-quality
+                building solutions executed with percision, efficiency, and uncompromising standards.
+            </p>
+             <div class="flex item-center justify-start w-full">
+            <button class="bg-[#FE9402] text-white px-5 py-3 rounded-md font-semibold ">Start Your Projects</button>
+        </div>
+        </div>
+    </div>
+<section id="services">
+    <div class="max-w-6xl mx-auto mt-40 px-3 ">
+        <h6 class="text-left font-semibold underline">Our Services</h6>
+        <div class="grid xs:grid-cols-1 md:grid-cols-3 gap-10 py-10">
+
+         <div class="rounded-md sm:w-100 md:w-96 p-4 bg-[#FE9402] text-white transition ease-in-out flex flex-col gap-5 lazy-content opacity-0 drop-shadow-lg ">
+            <i class="bi bi-tools text-white text-4xl"></i>
+            <h2 class="font-bold">General Construction</h2>
+            <p>We deliver high-quality construction services tailored to residential and commericial projects.
+                From site  perparation and structural development to final finishing, our team ensure durability, safety,
+                and long-team value in every build.
+            </p>
+             <div class="flex item-center justify-start w-full">
+            <button class="text-[#FE9402] bg-white px-5 py-3 rounded-md font-semibold ">Read More</button>
+        </div>
+         </div>
+         <div class="rounded-md sm:w-100 md:w-96 p-4  bg-white  flex flex-col gap-5 lazy-content opacity-0 drop-shadow-lg ">
+            <i class="bi bi-person text-[#FE9402] text-4xl"></i>
+            <h2 class="font-bold">Construction Management</h2>
+            <p>Our construction management solution provide complete project oversight, ensuring efficient 
+                coordination, budget control, risk management, and timely delivery. We maintain strict quality standards throghout every phase of the construction process.
+            </p>
+             <div class="flex item-center justify-start w-full">
+            <button class="text-[#FE9402] bg-white px-5 py-3 rounded-md font-semibold drop-shadow-xl hover:bg-[#FE9402] transition ease-in-out duration-300 hover:text-white">Read More</button>
+        </div>
+         </div>
+         <div class="rounded-md sm:w-100 md:w-96 p-4  bg-white transition ease-in-out flex flex-col gap-5 lazy-content opacity-0 drop-shadow-lg ">
+            <i class="bi bi-building text-[#FE9402] text-4xl"></i>
+            <h2 class="font-bold">Design and Build</h2>
+            <p>Our Integrated design and build services streamline your project from architectural planning to final construction. By combining creative design expertise with technical construction excellence, we deliver cost-effective and time-efficiet Building
+                solution.
+            </p>
+             <div class="flex item-center justify-start w-full">
+            <button class="text-[#FE9402] bg-white px-5 py-3 rounded-md font-semibold drop-shadow-xl hover:bg-[#FE9402] transition ease-in-out duration-300 hover:text-white">Read More</button>
+        </div>
+         </div>
+         <div class="rounded-md sm:w-100 md:w-96 p-4  bg-white transition ease-in-out flex flex-col gap-5 lazy-content opacity-0 drop-shadow-lg ">
+            <i class="bi bi-clipboard-check text-[#FE9402] text-4xl"></i>
+            <h2 class="font-bold">Preconstruction Consulting</h2>
+            <p>We provide strategic preconstruction consulting services including feasiblity studies, cost estimation, budgeting, and project
+                planning to final construction. By combining creative design expertise with technical construction excellence, we delivercost-effective building solution.
+            </p>
+             <div class="flex item-center justify-start w-full">
+            <button class="text-[#FE9402] bg-white px-5 py-3 rounded-md font-semibold drop-shadow-xl hover:bg-[#FE9402] transition ease-in-out duration-300 hover:text-white">Read More</button>
+        </div>
+         </div>
+         <div class="rounded-md sm:w-100 md:w-96 p-4  bg-white transition ease-in-out flex flex-col gap-5 lazy-content opacity-0 drop-shadow-lg ">
+            <i class="bi bi-house-gear text-[#FE9402] text-4xl"></i>
+            <h2 class="font-bold">House Renovation </h2>
+            <p>Our house renovation services enchance functionality, structural integrity, and modern aesthetics. Whether remodeling interiors or upgrading entire properties, we create high-quality living spaces that increase property value and comfort.</p>
+             <div class="flex item-center justify-start w-full">
+            <button class="text-[#FE9402] bg-white px-5 py-3 rounded-md font-semibold drop-shadow-xl hover:bg-[#FE9402] transition ease-in-out duration-300 hover:text-white">Read More</button>
+        </div>
+         </div>
+         <div class="rounded-md sm:w-100 md:w-96 p-4  bg-white transition ease-in-out flex flex-col gap-5 lazy-content opacity-0 drop-shadow-lg ">
+            <i class="bi bi-hammer text-[#FE9402] text-4xl"></i>
+            <h2 class="font-bold">Speacial Projects</h2>
+            <p>We handle specialized construction projects that require advanced planning, technical expertise, and customized
+                solution. Our team delivers innovative building strategies while maintaining compliance, safety, and supperior workmanship
+            </p>
+             <div class="flex item-center justify-start w-full">
+            <button class="text-[#FE9402] bg-white px-5 py-3 rounded-md font-semibold drop-shadow-xl hover:bg-[#FE9402] transition ease-in-out duration-300 hover:text-white">Read More</button>
+        </div>
+         </div>
+        
+        </div>
+      
+         
+    </div>
+    <div class="cursor-pointer md:px-10 md:py-5 md:w-10  w-5 px-9 py-5 flex items-center justify-center fixed right-0 bottom-1 bg-[#FE9402] rounded-full" onclick="showBot()">
+    <i class="bi bi-chat-dots text-white text-3xl font-bold"></i>
+</div>
+
+<div class=" invisible flex items-center justify-end md:justify-end w-full fixed right-0 bottom-20 md:bottom-20 px-5" id="botDiv">
+    <div class="w-96 bg-white shadow-xl rounded-2xl overflow-hidden flex flex-col drop-shadow-xl h-[330px] md:h-[350px] ">
+
+
+    <div class="bg-[#FE9402] text-white p-4 font-bold text-lg text-center">
+        Website Support Chatbot
+    </div>
+
+   
+    <div id="chatBox" class="h-96 p-4 overflow-y-auto space-y-3 text-sm">
+        <div class="bg-gray-200 p-3 rounded-lg w-fit">
+            Hello 👋 How can I help you today?
+        </div>
+    </div>
+
+    <div class="p-3 border-t flex gap-2">
+        <input 
+            id="userInput"
+            type="text"
+            placeholder="Type your message..."
+            class="flex-1 border-2 border-gray-400 rounded-lg px-3 py-2 outline-none"
+        >
+
+        <button 
+            onclick="sendMessage()"
+            class="bg-[#FE9402] text-white px-4 py-2 rounded-lg"
+        >
+            Send
+        </button>
+    </div>
+
+</div>
+</div>
+
+</section>
+   </section>
+
+   
+    <footer class=" bg-gray-900 text-white py-16 px-6 mt-20">
+  <div class="max-w-full mx-auto">
+    <div class=" grid grid-cols-1 md:grid-cols-4 gap-10">
+      <div class="flex gap-4 flex-col">
+      <h2 class="text-white text-4xl font-bold mb-4">Buildin<span class="text-orange-500">Craft</span></h2>
+        <p class="text-sm leading-relaxed">We build with integrity, innovation, and excellence. Devlivering sustainable construction solution that stand the test of time.</p>
+     
+      
+      
+      </div>
+    
+      <div class="flex gap-4 flex-col">
+        <h3 class="font-bold my-5">Quick Link</h3>
+   <p class="hover:text-[#FE9402] transition">Home</p>
+   <p class="hover:text-[#FE9402] transition">About us</p>
+   <p class="hover:text-[#FE9402] transition">Services</p>
+      <p class="hover:text-[#FE9402] transition">FAQs</p>
+      <p class="hover:text-[#FE9402] transition">Protfolio</p>
+      <p class="hover:text-[#FE9402] transition">Contact</p>
+      
+      
+      </div>
+      <div class="flex gap-4 flex-col">
+        <h3 class="font-bold my-5">Our Services</h3>
+   <p class="hover:text-[#FE9402] transition">General Contracting</p>
+   <p class="hover:text-[#FE9402] transition">Construction Management</p>
+   <p class="hover:text-[#FE9402] transition">Design & Build</p>
+      <p class="hover:text-[#FE9402] transition">House Renovation</p>
+      <p class="hover:text-[#FE9402] transition">Speacial Projects</p>
+      
+      
+      
+      </div>
+       <div class="flex gap-4 flex-col">
+        <h3 class="font-bold my-5">Get In Touch</h3>
+
+          <i class="bi bi-phone-fill hover:text-[#FE9402] transition"> +234 800 000 0000</i>
+          <i class="bi bi-geo-alt-fill hover:text-[#FE9402] transition"> 123, Construction Street Lagos</i>
+          <i class="bi bi-envelope-fill hover:text-[#FE9402] transition"> <span class="pl-2"><a href="mailto:support@buildincreaft.com" class="underline ">support@buildincreaft.com</a></span></i>
+          <i class="bi bi-envelope-fill hover:text-[#FE9402] transition"> <span class="pl-2"><a href="mailto:info@buildincreaft.com" class="underline ">info@buildincreaft.com</a></span></i>
+        
+     
+
+      
+      
+      
+      </div>
+    </div>
+    
+      <div class="border-t border-gray-800 mt-12 pt-6 text-sm text-center text-gray-500 ">&copy; 2026 buildincreaft. All right reserved.</div>
+    </div>
+</footer>
+  
+    <script src="java.js"></script>
+</body>
+</html>
